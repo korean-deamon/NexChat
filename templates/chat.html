@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexChat</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>NexChat</h1>
+            <div class="status">
+                <span id="statusText">Disconnected</span>
+            </div>
+        </div>
+
+        <div id="loginSection">
+            <h2>Join Chat</h2>
+            <form action="" onsubmit="connect(event)">
+                <input type="text" id="clientId" autocomplete="off" placeholder="Enter display name" required/>
+                <button type="submit">Join</button>
+            </form>
+        </div>
+
+        <div id="chatArea">
+            <div id="messages"></div>
+            <div class="input-area">
+                <form action="" onsubmit="sendMessage(event)">
+                    <input type="text" id="messageText" autocomplete="off" placeholder="Message..." required/>
+                    <button type="submit">Send</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/main.js"></script>
+</body>
+</html>
